@@ -16,16 +16,18 @@ body {
     line-height: 1.6;
     margin: 0;
     min-height: 100vh;
-    display: flex;
     justify-content: center;
     align-items: center;
     padding: 20px;
+    
 }
 
 /* 3. Auth form */
 .auth-container {
     width: 100%;
     max-width: 380px;
+    margin: 40px auto;
+    
 }
 
 h1 {
@@ -104,4 +106,83 @@ button:hover {
 
 .switch-link a {
     color: #30271B;
+}
+
+
+#footers{
+    display: inline-flex;
+    margin-top: 30px;
+    background-color: #2E2519;
+}
+#who{
+    color: white;
+    margin-left: 40px;
+    margin-top: 20px;
+}
+#do{
+    margin-left: 50px;
+    color: #F6F1E8;
+    margin-top: 40px;
+}
+#things{
+    margin-left: 0px;
+    color: #F6F1E8;
+    margin-top: 40px;
+}
+#last{
+      margin-left: 0;
+    color: #F6F1E8;
+    margin-top: 40px;
+}
+#search-input{
+    background-color: transparent;
+    padding: 15px;
+    border: #3a3936 1px solid;
+}
+#join{
+    padding: 15px;
+    background-color: #5C6247;
+    border: #3a3936 1px solid;
+    color: white;
+}
+
+#join:hover{
+    background-color: #838b65;
+}
+
+
+
+#align_footer{
+    display: inline-flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+
+}
+#align_list{
+    display: inline-flex;
+    float: right;
+}
+#align_list i{
+    margin-left: 10px;
+    margin-right: 10px;
+    color: white;;
+}
+#hr_edit{
+      border: none;
+    height: 1px;
+    background-color: #898477;
+}
+
+#solace{
+      font-family: "Cormorant Garamond", serif;
+
+}
+footer{
+    font-family: "Cormorant Garamond", serif;
+}
+input{
+    border: 1px solid;
+    border-color: #F6F1E8;
+    background-color: #FCFBF7;
 }
