@@ -1,0 +1,320 @@
+*{
+    box-sizing: border-box;
+}
+
+
+body{
+    margin: 0;
+}
+
+
+a{
+    color: inherit;
+    text-decoration: none;
+}
+
+
+.navlinks{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+.container{
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+
+.navlinks a,
+.header-actions span{
+    white-space: nowrap;
+}
+
+
+.header .header-actions i{
+    font-size: 16px;
+    color: inherit;
+}
+
+
+.header{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #fbf9f5;
+    border-bottom: 1px solid #e3dccf;
+}
+.header-inner{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 96px;
+}
+
+.navbar, .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex: 1;
+}
+.header-actions{
+    justify-content: flex-end;
+    gap: 24px;
+}
+.navlinks{
+    display: flex;
+    gap: 40px;
+    
+}
+.navlinks a:hover,
+.navlinks a.active {
+    color: #687359;
+    border-bottom: 1px solid #687359;}
+
+.header-actions a{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.navbar a, .header-actions a{
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+}
+.header-actions a:hover{
+    color: #687359;
+}
+
+.logo{
+    font-size: 30px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+}
+.logo:hover{
+    color: #687359;
+}
+
+
+#quiet{
+    font-family: "Cormorant Garamond", serif;
+}
+
+
+
+body{
+    background-color: #fbf9f5;
+      font-family: "Bodoni Moda", serif;
+}
+
+
+#center_them{
+    text-align: center;
+    background-image: url(Minimalist\ Botanical\ Shadows\ and\ Branch.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 350px;
+    align-content: center;
+}
+#Shop{
+ font-size: 60px;
+ font-family: "Cormorant Garamond", serif;
+
+}
+
+#center_them p {
+    margin: 10px;
+    margin-bottom: 3px;
+    
+}
+
+#searchbar{
+    color: grey;
+    margin-left: 20px;
+}
+#category button{
+ padding: 12px;
+ 
+ background-color: #FAF8F4;
+ border: none;
+ border-bottom: 1px solid #e3dccf;
+ border-radius: 10px;
+ 
+ margin-right: 5px;
+ color: #33271F;
+ font-weight: 300;
+}
+#sliders{
+    color: #33271F;
+    margin-left: 20px;
+    margin-right: 5px;
+}
+#prefers{
+    background-color: #FAF8F4;
+    border-radius: 0;
+    border-color: rgb(0, 0, 0) ;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+    border-bottom: 1px solid grey;
+    color: #33271F;
+    padding: 10px;
+}
+#shopping_button{
+    display: inline-flex;
+    margin-right: 5px;
+    align-items: center;
+    margin-left: 10px;
+    border: 1px solid whitesmoke;
+    background-color: transparent;
+    
+}
+#shopping_button:hover{
+    background-color: #5C6247;
+}
+
+
+#bag_icon{
+    margin-left: 5px;
+    margin-right: 8px;
+    color: #33271F;
+}
+#category button:hover{
+    border: 1px solid black;
+}
+#mainone{
+    display: inline-flex;
+}
+#firstdiv{
+    text-align: center;
+    margin-right: 10px;
+    margin-left: 20px;
+    color: #30271B;
+}
+#seconddiv{
+   text-align: center;
+   margin-right: 10px;
+   color: #30271B;
+}
+#thirddiv{
+   text-align: center;
+   margin-right: 10px;
+   color: #30271B;
+}
+#fourthdiv{
+  text-align: center;
+  margin-right: 10px;
+  color: #30271B;
+}
+#enlarge{
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-weight: 400;
+    
+}
+#bodylotion{
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+#price{
+    font-size: 15px;
+    margin-top: 10px;
+    font-weight: 400;
+    
+}
+
+
+#add{
+    color: #30271B;
+    background-color: #fbf9f5 ;
+    border: 1px solid black;
+    border-top: 0;
+    border-right: 0;
+    border-left: 0;
+}
+#add:hover{
+    color: #4e3f2c;
+}
+#products{
+  width: 100%;
+  height: 360px;      
+  object-fit: cover;   
+  object-position: center;
+  display: block;
+}
+#footers{
+    display: inline-flex;
+    margin-top: 30px;
+    background-color: #2E2519;
+}
+#who{
+    color: white;
+    margin-left: 40px;
+    margin-top: 20px;
+}
+#do{
+    margin-left: 50px;
+    color: #F6F1E8;
+    margin-top: 40px;
+}
+#things{
+    margin-left: 0px;
+    color: #F6F1E8;
+    margin-top: 40px;
+}
+#last{
+      margin-left: 0;
+    color: #F6F1E8;
+    margin-top: 40px;
+}
+#search-input{
+    background-color: transparent;
+    padding: 15px;
+    border: #3a3936 1px solid;
+}
+#join{
+    padding: 15px;
+    background-color: #5C6247;
+    border: #3a3936 1px solid;
+    color: white;
+}
+
+#join:hover{
+    background-color: #838b65;
+}
+
+
+
+#align_footer{
+    display: inline-flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+
+}
+#align_list{
+    display: inline-flex;
+    float: right;
+}
+#align_list i{
+    margin-left: 10px;
+    margin-right: 10px;
+    color: white;;
+}
+#hr_edit{
+      border: none;
+    height: 1px;
+    background-color: #f4f2ee;
+}
+
+#solace{
+      font-family: "Cormorant Garamond", serif;
+
+}
+footer{
+    font-family: "Cormorant Garamond", serif;
+}

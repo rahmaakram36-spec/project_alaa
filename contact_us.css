@@ -231,7 +231,8 @@ label{
     margin-left: 40px;
     margin-top: 25px;
     font-size: 30px;
-    font-weight: lighter;
+    font-weight: 200;
+    font-family: "Cormorant Garamond", serif;
     
 }
 #visit{
@@ -239,6 +240,7 @@ label{
     margin-top: 10px;
     font-size: 40px;
     font-weight: lighter;
+    font-family: "Cormorant Garamond", serif;
 }
 
 i {
