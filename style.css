@@ -217,7 +217,7 @@ button:hover {
     margin-top: 40px;
 }
 #search-input{
-    background-color: transparent;
+    background-color: transparent; /*بتبقي نفس اللون بتاع ال body*/
     padding: 15px;
     border: #3a3936 1px solid;
 }
@@ -262,9 +262,5 @@ button:hover {
 }
 footer{
     font-family: "Cormorant Garamond", serif;
-}
-input{
-    border: 1px solid;
-    border-color: #F6F1E8;
-    background-color: #FCFBF7;
+    margin-top: 0;
 }
