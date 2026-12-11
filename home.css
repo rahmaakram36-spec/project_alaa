@@ -475,3 +475,8 @@ font-family: "Cormorant Garamond", serif;
 footer{
 font-family: "Cormorant Garamond", serif;
 }
+input{
+    border: 1px solid;
+    border-color: #F6F1E8;
+    background-color: #FCFBF7;
+}
