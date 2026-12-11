@@ -107,7 +107,7 @@ a{
 
 body{
     background-color: #fbf9f5;
-      font-family: "Bodoni Moda", serif;
+    font-family: "Bodoni Moda", serif;
 }
 
 
@@ -117,7 +117,7 @@ body{
     background-repeat: no-repeat;
     background-size: cover;
     height: 350px;
-    align-content: center;
+    align-content: center; /* vertically بتخلي الي محدداه يبقي في النص  */
 }
 #Shop{
  font-size: 60px;
@@ -137,12 +137,10 @@ body{
 }
 #category button{
  padding: 12px;
- 
  background-color: #FAF8F4;
  border: none;
  border-bottom: 1px solid #e3dccf;
  border-radius: 10px;
- 
  margin-right: 5px;
  color: #33271F;
  font-weight: 300;
@@ -164,16 +162,16 @@ body{
     padding: 10px;
 }
 #shopping_button{
-    display: inline-flex;
+    display: inline-flex; /* بديها لل div or button علشان اي حاجه جواهم تيجي جمب بعض */
     margin-right: 5px;
-    align-items: center;
+    align-items: center; /* بتخلي الي جوا يجي في النص بس horizontally */
     margin-left: 10px;
-    border: 1px solid whitesmoke;
+    border: 1px solid whitesmoke; /* */
     background-color: transparent;
     
 }
 #shopping_button:hover{
-    background-color: #5C6247;
+    background-color: #5C6247; /* الالوان جبتها من موقع اسمه colorhunt */
 }
 
 
@@ -242,12 +240,12 @@ body{
 #products{
   width: 100%;
   height: 360px;      
-  object-fit: cover;   
-  object-position: center;
-  display: block;
+  object-fit: cover;    /*علشان الصوره تظهر كلها و متكونش جزء بس الي ظاهر*/
+  object-position: center; /* علشان تبقي لبصوره في النص*/
+  display: block;  /*بتشيل اي فراغ او مساحه فاضيه تحت الصوره  */
 }
 #footers{
-    display: inline-flex;
+    display: inline-flex;  /* بيخلي ال divs تيجي جمب بعض و ال flex بيخليني اقدر اتحكم في مكانهم*/
     margin-top: 30px;
     background-color: #2E2519;
 }
@@ -293,7 +291,7 @@ body{
     display: inline-flex;
     width: 100%;
     align-items: center;
-    justify-content: space-between;
+    justify-content: space-between; /*بيخلي كل ال divs متقسمين بالتساوي كمسافه بينهم*/
 
 }
 #align_list{
@@ -312,7 +310,7 @@ body{
 }
 
 #solace{
-      font-family: "Cormorant Garamond", serif;
+      font-family: "Cormorant Garamond", serif; /*جبت ال font من google fonts*/
 
 }
 footer{
