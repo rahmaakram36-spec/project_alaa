@@ -405,75 +405,83 @@ h3{
 
 
 
+/* i {
+    font-size: 25px;
+   color: #5C6247;
+} */
+
+
 #footers{
-display: inline-flex;
-margin-top: 30px;
-background-color: #2E2519;
+    display: inline-flex;
+    margin-top: 30px;
+    background-color: #2E2519;
 }
 #who{
-color: white;
-margin-left: 40px;
-margin-top: 20px;
+    color: white;
+    margin-left: 40px;
+    margin-top: 20px;
 }
 #do{
-margin-left: 50px;
-color: #F6F1E8;
-margin-top: 40px;
+    margin-left: 50px;
+    color: #F6F1E8;
+    margin-top: 40px;
 }
 #things{
-margin-left: 0px;
-color: #F6F1E8;
-margin-top: 40px;
+    margin-left: 0px;
+    color: #F6F1E8;
+    margin-top: 40px;
 }
 #last{
-margin-left: 0;
-color: #F6F1E8;
-margin-top: 40px;
+      margin-left: 0;
+    color: #F6F1E8;
+    margin-top: 40px;
 }
 #search-input{
-background-color: transparent;
-padding: 15px;
-border: #3a3936 1px solid;
+    background-color: transparent; /*بتبقي نفس اللون بتاع ال body*/
+    padding: 15px;
+    border: #3a3936 1px solid;
 }
 #join{
-padding: 15px;
-background-color: #5C6247;
-border: #3a3936 1px solid;
-color: white;
+    padding: 15px;
+    background-color: #5C6247;
+    border: #3a3936 1px solid;
+    color: white;
 }
 
 #join:hover{
-background-color: #838b65;
+    background-color: #838b65;
 }
 
+
+
 #align_footer{
-display: inline-flex;
-width: 100%;
-align-items: center;
-justify-content: space-between;
+    display: inline-flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between; /*بتخلي كل ال divs او items جوا عموما تتوزع بمسافه متساويه بينهم*/
 
 }
 #align_list{
-display: inline-flex;
-float: right;
+    display: inline-flex;
+    float: right;
 }
 #align_list i{
-margin-left: 10px;
-margin-right: 10px;
-color: white;;
+    margin-left: 10px;
+    margin-right: 10px;
+    color: white;;
 }
 #hr_edit{
-border: none;
-height: 1px;
-background-color: #898477;
+      border: none;
+    height: 1px;
+    background-color: #898477;
 }
 
 #solace{
-font-family: "Cormorant Garamond", serif;
+      font-family: "Cormorant Garamond", serif;
 
 }
 footer{
-font-family: "Cormorant Garamond", serif;
+    font-family: "Cormorant Garamond", serif;
 }
 input{
     border: 1px solid;
