@@ -13,7 +13,7 @@ img{
     display: block;
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: cover; /* esta3mlt de 34an el sora tfit el box without changing aspect ratio */
 }
 
 a{
@@ -27,7 +27,7 @@ ul{
 
 button{
     font-family: inherit;
-    cursor: pointer;
+    cursor: pointer; /* so when you hover on it the cursor changes */
     border: none;
     background: none;
 }
@@ -52,7 +52,7 @@ h3{
     padding: 0 24px;
 }
 .center{
-    text-align: center;
+    text-align: center; /* so every element i gave center will have its text aligned in the center */
 }
 
 .eyebrow{
@@ -65,7 +65,7 @@ h3{
 
 
 .btn{
-    display: inline-block;
+    display: inline-block; /* display 3amla zy mix maben float w position bt7aded el box el han7ot fi el elements */
     padding: 18px 40px;
     font-size: 13px;
     font-weight: 500;
@@ -77,11 +77,11 @@ h3{
     color:#ffffff;
 }
 .btn-outline-light{
-    border: 1px solid rgba(255, 255, 255, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.7); /* so the button's borders are light */
     color: #ffffff;
 }
 .btn-outline-dark{
-    border: 1px solid #2E2519;
+    border: 1px solid #2E2519; /* so the button's borders are dark */
     color: #2E2519;
 }
 
@@ -100,16 +100,16 @@ h3{
 
 
 .header{
-    position: sticky;
+    position: sticky; /* i used sticky position for navbar 34an bykhali accessible lma bnscroll byfdal lesa zaher w n2dar nesta3mlo */
     top: 0;
-    z-index: 10;
+    z-index: 10; /* because i used position sticky i had to use z index so the elements on the page dont mix with the navbar */
     background: #fbf9f5;
     border-bottom: 1px solid #e3dccf;
 }
 .header-inner{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+    display: flex; /* display flex btsa3ed f el ta7akom f el space that the child elements are in */
+    align-items: center; /* centers (child) elements vertically, its used after using display flex*/
+    justify-content: space-between; /* centers (child) elements horizontally, its also used after using display flex */
     height: 96px;
 }
 
@@ -159,8 +159,8 @@ h3{
 
 
 .hero{
-    background: linear-gradient(rgba(30, 25, 20, 0.55), rgba(30, 25, 20, 0.2)),
-    url(Body_Launch_-_Desktop.webp) center / cover no-repeat;
+    background: linear-gradient(rgba(30, 25, 20, 0.55), rgba(30, 25, 20, 0.2)), /* linear gradient places an almost transparent layer over the image to give a dark or tinted effect depending on the colors you pick */
+    url(Body_Launch_-_Desktop.webp) center / cover no-repeat; /* center is for position, cover is the size (letting the picture cover the area), and no repeat is for the repeat. */
     color: #ffffff;
     padding: 140px 0;
 }
@@ -188,8 +188,8 @@ h3{
 }
 .trust-bar ul{
     display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
+    justify-content: space-between; /*it pushes each item to the far left and right then divides the spaces between each elements */
+    flex-wrap: wrap; /* lets the items fall to the lower line so the elemnts dont overfloat out of the container */
     gap: 16px 32px;
 }
 .trust-bar li{
@@ -217,7 +217,7 @@ h3{
 .section-head{
     display: flex;
     justify-content: space-between;
-    align-items: flex-end;
+    align-items: flex-end; /* align items to the far end */
     margin-bottom: 48px;
     max-width: 1000px;
     margin-left: auto;
@@ -240,7 +240,7 @@ h3{
 }
 
 .grid-3{
-    grid-template-columns: repeat(3,1fr);
+    grid-template-columns: repeat(3,1fr); /* bt7aded the number and width of columns in a grid fa hena its 3 equal width columns  */
     gap: 60px;
     margin: 56px auto 0;
 }
@@ -251,7 +251,7 @@ h3{
 }
 
 .collection img{
-    aspect-ratio: 4/5;
+    aspect-ratio: 4/5; /* this forces the element to stay in this specific width/height ratio */
     height: auto;
     margin-bottom: 24px;
 }
@@ -314,7 +314,7 @@ h3{
 
 
 .about{
-    display: grid;
+    display: grid; /* almost always used when grid template column is used because it reads that there is a grid */
     grid-template-columns: 500px 1fr;
     gap: 90px;
     align-items: center;
@@ -414,7 +414,7 @@ h3{
 #footers{
     display: inline-flex;
     margin-top: 30px;
-    background-color: #2E2519;
+    background-color: #2E2519;  
 }
 #who{
     color: white;
